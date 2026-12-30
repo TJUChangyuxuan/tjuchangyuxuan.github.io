@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yuxuan Chang · 常宇轩 | Tianjin University</title>
+<meta name="description" content="Yuxuan Chang (常宇轩), Tianjin University. Research interests in machine learning and statistical inference.">
+<style>
+*{box-sizing:border-box}
+body{background:#faf9f4;color:#142f45;margin:0;font:17px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1120px;width:86%;margin:auto}
+nav,footer,.links,.row{display:flex;align-items:center;justify-content:space-between;gap:20px}
+nav{padding:28px 0;border-bottom:1px solid #bac7c8}
+b{font: bold 26px Georgia;letter-spacing:-2px}
+b i{color:#ce4f30}
+a,button{color:inherit;text-decoration:none}
+a:hover,button:hover{color:#b54425}
+button{border:1px solid #aabbbe;background:none;padding:5px 13px;border-radius:22px;cursor:pointer;font:inherit}
+.links,footer{font-size:14px}
+.hero{display:grid;grid-template-columns:56% 44%;align-items:center;padding:66px 0 74px}
+small{display:block;font:600 12px/1.5 monospace;text-transform:uppercase;letter-spacing:2px;color:#a44127}
+h1,h2{font-family:Georgia,"Songti SC",serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(56px,6.6vw,90px);letter-spacing:-.052em;margin:22px 0 12px}
+.cn{font:26px Georgia,SimSun,serif;letter-spacing:.18em;color:#45637a}
+.address{margin:34px 0 4px;font-weight:500}
+.mail{border-bottom:1px solid #73919e;padding-bottom:4px;color:#1b5373}
+svg{width:100%;display:block}
+.row{align-items:baseline;padding:45px 0 55px;border-top:1px solid #bac7c8}
+h2{font-size:36px;letter-spacing:-1px}
+p{width:64%;margin:0;color:#324f63;max-width:670px;font-size:19px}
+footer{padding:24px 0 34px;border-top:1px solid #bac7c8;color:#45637a}
+[lang=en] .zh,[lang=zh] .en{display:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:42px 0 25px}svg{max-width:370px;margin:20px auto 0}.row{display:block;padding:30px 0}p{width:100%;font-size:17px;margin-top:16px}h1{font-size:clamp(44px,12.5vw,72px)}h2{font-size:30px}.links{gap:14px}nav{padding:18px 0}.address{margin-top:24px}footer{flex-wrap:wrap}}
+</style>
+<main>
+<nav><b>YC<i>.</i></b><div class="links"><a href="https://github.com/TJUChangyuxuan">GitHub ↗</a><button type="button" onclick="document.documentElement.lang=document.documentElement.lang==='en'?'zh':'en'"><span class="en">中文</span><span class="zh">English</span></button></div></nav>
+<section class="hero">
+<div>
+<small><span class="en">Tianjin · China</span><span class="zh">中国 · 天津</span></small>
+<h1>Yuxuan Chang</h1><div class="cn">常宇轩</div>
+<div class="address"><span class="en">Tianjin University</span><span class="zh">天津大学</span></div>
+<a class="mail" href="mailto:yuxuanchang@tju.edu.cn">yuxuanchang@tju.edu.cn ↗</a>
+</div>
+<svg viewBox="0 0 480 380" aria-hidden="true">
+<defs><clipPath id="frame"><rect x="15" y="10" width="450" height="360" rx="180"/></clipPath>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".75" fill="#7298a6"/></pattern></defs>
+<g clip-path="url(#frame)"><path fill="#e5eeeb" d="M0 0H480V380H0Z"/><path fill="url(#dots)" opacity=".55" d="M0 0H480V380H0Z"/>
+<circle cx="310" cy="114" r="58" fill="#df633e"/>
+<g id="ridges" stroke="#20516c" stroke-width="1.3" fill="#faf9f4"></g></g>
+</svg>
+</section>
+<section class="row"><h2><span class="en">Research interests</span><span class="zh">研究兴趣</span></h2>
+<p class="en">I study how to assess the reliability of machine learning predictions with limited labels. When we check only a sample of predictions, what can we say about the errors in the ones we leave unchecked?</p>
+<p class="zh">我关注如何用有限的标注数据评估机器学习预测的可靠性。如果只抽查一部分预测，我们能对剩余预测的错误率做出怎样的判断？</p></section>
+<footer><span>© Yuxuan Chang</span><a href="https://gist.github.com/TJUChangyuxuan">GitHub Gists ↗</a></footer>
+</main>
+<script>
+const group=document.getElementById('ridges');
+for(let i=0;i<53;i++){
+ let d='M-5 420';
+ for(let x=-5;x<=490;x+=3){
+ const y=180+i*4.55-62*Math.exp(-((x-143-i*3)**2)/5500)+26*Math.sin(x/65+i*.065)+9*Math.sin(x/29-i*.06);
+ d+='L'+x+' '+y.toFixed(1);
+ }
+ const path=document.createElementNS(group.namespaceURI,'path');
+ path.setAttribute('d',d+'L490 420Z');group.append(path);
+}
+</script>
+</html>
